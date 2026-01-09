@@ -36,23 +36,39 @@ Ce dépôt correspond à la **version web (frontend)** du projet.
 
 ---
 
-## 📁 Structure du projet
-
-```text
+## 📁 STRUCTURE FINALE (PRO)
 sport-elite-international/
 │
-├── index.html          # Page d’accueil
-├── login.html          # Page de connexion
-├── register.html       # Page d’inscription
+├── frontend/
+│   └── (ton code actuel)
+│
+├── index.html
+├── login.html
+├── register.html
+├── dashboard.html        ← NOUVEAU (espace étudiant)
 │
 ├── css/
-│   └── style.css       # Styles globaux
+│   └── style.css
 │
 ├── js/
-│   ├── main.js         # Logique générale du site
-│   └── auth.js         # Connexion / Inscription (frontend)
+│   ├── main.js
+│   ├── auth.js
+│   └── upload.js         ← NOUVEAU
 │
 ├── assets/
-│   └── images/         # Images et médias
+│   └── images/
 │
-└── README.md           # Documentation du projet
+└── README.md
+│
+└── backend/
+    ├── server.js
+    ├── package.json
+    ├── .env
+    ├── config/
+    │   └── db.js
+    ├── routes/
+    │   └── auth.routes.js
+    ├── controllers/
+    │   └── auth.controller.js
+    └── models/
+        └── User.js
